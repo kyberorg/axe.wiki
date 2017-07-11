@@ -7,7 +7,7 @@ Several options here:
 ### Default (aka HtmlUnit) ###
 HtmlUnit is headless browser
 
-** Procs: **
+**Procs:**
 
 + Zero-configuration
 
@@ -26,7 +26,7 @@ Download latest from [here](https://sites.google.com/a/chromium.org/chromedriver
 
 **Note for Windows users:** There only 32-bit driver available. This works fine with 64-bit Chrome. 
 
-** Procs: **
+**Procs:**
 
 + Close to real user experience (what end-user sees)
 
