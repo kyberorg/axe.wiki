@@ -51,7 +51,7 @@ Browser:  ``` -Dselenide.browser=chrome ```
 
 Path to Chrome driver ``` -Dwebdriver.chrome.driver=C:/opt/chromedriver.exe```
 
-![yals-chrome-run.PNG](https://bitbucket.org/repo/ngkp7X4/images/859886956-yals-chrome-run.PNG)
+![yals-chrome-run.PNG](https://habrastorage.org/web/fc9/bd0/4c0/fc9bd04c04894f02a7c68adcc2e91071.PNG)
 
 ## Screenshots ##
 Few moments to mention:
@@ -63,4 +63,4 @@ Few moments to mention:
 3. Recommended to clean target directory each run
 This clean be done by executing ``` mvn clean ``` each run
 
-![yals-test-clean.PNG](https://bitbucket.org/repo/ngkp7X4/images/1739222762-yals-test-clean.PNG)
+![yals-test-clean.PNG](https://habrastorage.org/web/a96/605/5d6/a966055d61de4b3ea52de1b0c5ddaa5e.PNG)
