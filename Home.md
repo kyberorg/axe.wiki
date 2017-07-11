@@ -1,3 +1,3 @@
 ## Pages in the wiki ##
 * [Plans](Plaanit)
-* [About:Tests](About:Tests)
+* [About:Tests](https://github.com/virtalab/yals/wiki/About:Tests)
