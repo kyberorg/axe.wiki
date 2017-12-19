@@ -5,17 +5,22 @@
 3. Repo change to github as yals2 näiteks. 
 4. Deploy new,yals as yals
 
-# Version 2.0.1
-## Ideaat
-* Do banner: "N overall links saved"
-
 # Version 2.1
 ## Ideeat
-* Google Auth
+* Do banner: "N overall links saved"
+* Do banner about public access
 * Salvestatut links taulu
-* Auth kasutaja saa salvestada linkid oma identiga
 
 # Version 2.2
+## Ideeat
+* Local auth
+* Auth kasutaja saa salvestada linkid oma identiga
+
+# Version 2.2.1
+## Ideeat
+* Google Auth
+
+# Version 2.2.2
 ## Ideeat
 * Eesti ID-kaart auth
 * Eesti Mobil-ID auth
