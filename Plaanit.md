@@ -1,4 +1,4 @@
-#Version 2.3 Auth Story
+# Version 2.3 Auth Story
 
 GIT: trunk -> auth
 
