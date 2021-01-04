@@ -19,3 +19,4 @@
 ### Release
 * Do release in GitHub with release notes from `Readme.MD`
 * Deploy release
+* Do **NOT** forget closing Milestone
