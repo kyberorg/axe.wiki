@@ -5,6 +5,7 @@
 * z - small feature or bugfix
 
 ## Control points
+* Sec OK: Latest dependencies (recommended)
 * Dev OK: Tests are green
 * Ops OK: RC should be at Demo within at least 6 hours before Release.
 
