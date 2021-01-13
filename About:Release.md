@@ -14,10 +14,10 @@
 
 ### Preparation (in branch)
 * Change `pom.xml` with new version
-* Update `Readme.MD` Release Notes
+* Update `CHANGELOG.md` Release Notes
 * PR to trunk
 
 ### Release
-* Do release in GitHub with release notes from `Readme.MD`
+* Do release in GitHub with release notes from `CHANGELOG.md`
 * Deploy release
 * Do **NOT** forget closing Milestone
